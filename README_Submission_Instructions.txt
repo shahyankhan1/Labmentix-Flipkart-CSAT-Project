@@ -10,15 +10,3 @@ Files included:
 
 3. Labmentix_Video_Presentation_Script.txt
    - 7-minute narration script for your required submission video.
-
-Before submitting:
-- Open the notebook in Google Colab/Jupyter.
-- Replace the name "Shahyan" with your official name if needed.
-- Add your GitHub repository link in the GitHub Link section.
-- Run all cells once.
-- Record a 7-minute video using Zoom, Loom, or OBS while explaining the notebook.
-
-Suggested final submission:
-- Submit the .ipynb file.
-- Submit/share the recorded video link if Labmentix asks for video.
-- Upload notebook + dataset to GitHub and paste the GitHub link in the notebook.
